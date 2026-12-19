@@ -10,7 +10,7 @@ Full Stack Developer • Artificial Intelligence Engineer • Software Engineer
 
 <div align="center">
 
-🎓 Bachelor's Degree in Information Systems & Artificial Intelligence
+🎓Master's Degree in Information Systems & Artificial Intelligence
 
 💻 Passionate about building scalable web applications and intelligent AI solutions
 
